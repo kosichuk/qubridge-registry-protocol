@@ -1,0 +1,1 @@
+# qubridge-registry-protocol
